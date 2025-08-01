@@ -1,0 +1,123 @@
+body {
+    font-family: 'Poppins', sans-serif; 
+    background: linear-gradient(to right, #000000, #332b00); 
+    color: #fdfdfd; 
+    min-height: 100vh; 
+    overflow-x: hidden; 
+}
+
+
+.navbar .btn-outline-dark {
+    background-color: black;
+    color: white;
+    border-color: black;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    cursor: pointer; 
+}
+
+.navbar .btn-outline-dark:hover {
+    background-color: white;
+    color: black; 
+    border-color: white;
+}
+
+.iphone-section {
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    animation: fadeInScale 1s ease-out forwards;
+    opacity: 0; 
+    transform: translateY(20px); 
+}
+
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+#iphone16 {
+    animation-delay: 0.5s; 
+}
+
+.iphone-section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.5s ease-in-out; 
+}
+
+.iphone-section img:hover {
+    transform: scale(1.03); 
+}
+
+.iphone-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.iphone-info h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000000; 
+}
+
+.iphone-info p {
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+
+.feedback-form-container {
+    background-color: rgba(0, 0, 0, 0.7); 
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transition: all 0.8s ease-in-out; 
+    animation: fadeInScale 1s ease-out forwards; 
+}
+
+.feedback-form-container:hover {
+    transform: translateY(-5px);
+}
+
+.feedback-form-container .form-label {
+    color: #ffd700;
+    font-weight: 600;
+}
+
+.feedback-form-container .form-control {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.feedback-form-container .form-control:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: #ffd700;
+    box-shadow: 0 0 0 0.25rem rgba(255, 215, 0, 0.25);
+}
+
+.feedback-form-container .btn-primary {
+    background-color: #ffd700;
+    border-color: #ffd700;
+    color: black;
+    font-weight: 600;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.feedback-form-container .btn-primary:hover {
+    background-color: #e6c200;
+    border-color: #e6c200;
+    color: black;
+}
